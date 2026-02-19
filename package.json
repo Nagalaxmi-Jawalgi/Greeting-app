@@ -1,0 +1,13 @@
+{
+  "name": "greeting-web-app",
+  "version": "1.0.0",
+  "description": "Modern greeting web application with animations",
+  "scripts": {
+    "test": "npx playwright test",
+    "start": "npx serve -l 3000 .",
+    "serve": "npx serve -l 3000 ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
